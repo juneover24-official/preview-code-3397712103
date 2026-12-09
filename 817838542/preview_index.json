@@ -1,7 +1,7 @@
 {
   "qq_number": "3397712103",
   "group_number": "817838542",
-  "updated_at": "2026-12-09T07:11:08+00:00",
+  "updated_at": "2026-12-09T07:12:33+00:00",
   "skins": [
     {
       "name": "离の冬日一二布布脆",
@@ -37,6 +37,13 @@
       "thumb": "离の冬日一二布布脆无漂.bdi_py_26_light_thumb.png",
       "full": "离の冬日一二布布脆无漂.bdi_py_26_light_thumb.png",
       "file_id": "412fe14892e0581069bac64007e157d3"
+    },
+    {
+      "name": "离の冬日一二布布脆",
+      "file": "离の冬日一二布布脆.bdi",
+      "thumb": "离の冬日一二布布脆.bdi_py_26_light_thumb.png",
+      "full": "离の冬日一二布布脆.bdi_py_26_light_thumb.png",
+      "file_id": "7e845e6c154c11c17b85eb2374eef4e0"
     }
   ]
 }
